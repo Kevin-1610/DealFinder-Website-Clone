@@ -1,0 +1,452 @@
+*{
+    box-sizing: border-box;
+    font-family: "Geom", sans-serif;
+}
+html{
+    scroll-behavior: smooth;
+}
+
+
+/* Navigation Bar-------------------------------------------------------------------------------------- */
+
+#navbar{
+    display: flex;
+    align-items: center;
+    position: relative;
+    top: 0px;
+    z-index: 999;
+    margin-left: 35 px;
+}
+.right{
+        display: inline-block;
+        /*border: 2px solid rgb(255, 255, 255);*/
+        position: absolute;
+        right: 35px;
+}
+.nav-btn{
+        background-color: transparent;
+        color: rgb(255, 255, 255);
+        padding: 8px 16px;
+        margin: 8px 8px;
+        cursor: pointer;
+        font-size: 20px;
+        border: none;
+        font-weight: bold;
+}
+.nav-btn:hover{
+    color: yellow;
+    background-color: transparent;
+}
+#logo{
+    margin: 10px 35px;
+}
+#logo img{
+    height: 60px;
+    width: 120px;
+    margin: 0px;
+}
+#navbar ul{
+    display: flex;
+}
+
+#navbar ul li{
+    display: flex;
+    /* color: white; */
+    list-style: none;
+    font-size: 1.5rem;
+}
+#navbar ul li a{
+    color: rgb(255, 255, 255);
+    display: block;
+    padding: 3px 22px;
+    border-radius: 20px;
+    text-decoration: none;
+    font-weight: bold;
+}
+#navbar ul li a:hover{
+    color: yellow;
+    background-color: transparent;
+}
+
+
+
+/* Home section ----------------------------------------------------------------------------------------*/
+
+#home{
+    display: flex;
+    flex-direction: column; 
+    height: 400px;
+    padding: 0px 180px;
+}   
+#home::before{
+    content: "";
+    background: url('Images/backgrnd-img.jpeg')no-repeat center center/cover;
+    position: absolute;
+    height: 510px;
+    width: 100%;
+    top: 0px;
+    left: 0px;
+    z-index: -1;
+    opacity: 0.9;
+}
+.home2::before{
+    content: "";
+    background-color: #00000080;
+    position: absolute;
+    height: 510px;
+    width: 100%;
+    top: 0px;
+    left: 0px;
+    z-index: 1;
+    opacity: 0.8;
+}
+#container{
+    max-width: 1224px;
+    width: 100%;
+    margin: 75px auto 0;
+    position: absolute;
+    z-index: 1;
+    padding: 0 12px;
+}
+#container h2{
+    font-size: 22px;
+    margin: 0px 0px 5px;
+    color: white;
+}
+#container h1{
+    font-size: 60px;
+    color: yellow;
+    margin: 0px 0px 5px;
+}
+#container p{
+    color: rgb(255, 255, 255);
+    font-size: 26px;
+    margin: 0px 0px 30px;
+}
+.appDown img{
+    width: 150px;
+}
+
+
+
+/* Middle Section-------------------------------------------------------------------------------------- */
+
+#middle-part{
+    padding-block: 100px;
+    padding-top: 48px;
+}
+#container-2{
+    max-width: 1224px;
+    padding-left: 12px;
+    padding-right: 12px;
+    margin-left: 180px;
+    margin-right: 180px;
+}
+.search{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+aside{
+    flex-shrink: 0;
+    font-size: 20px;
+    font-weight: 500;
+    line-height: 105%;
+    color: black;
+}
+.searchRow{
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    width: 100%;
+}
+
+#location{
+    padding: 12px;
+    text-align: center;
+    width: 420px;
+    border-width: 1px;
+    border-style: solid;
+    border-color: #cccccc;
+    border-radius: 100px 0 0 100px;
+}
+/* #location::before{
+    z-index: ;
+    background: url('Images/location-logo.svg');
+} */
+#deal{
+    padding: 12px;
+    text-align: center;
+    width: 420px;
+    border-color: #cccccc;
+    border-width: 1px;
+    border-style: solid;
+}
+.clear-btn{
+    text-align: center;
+    height: 45px;
+    width: 100px;
+    border: none;
+    cursor: pointer;
+    background-color: rgb(233, 215, 24);
+}
+.clear-btn:hover{
+    filter: brightness(0.8);
+}
+.search-btn{
+    text-align: center;
+    height: 45px;
+    width: 100px;
+    border: none    ;
+    border-radius: 0 100px 100px 0;
+    cursor: pointer;
+    color: white;
+    background-color: rgb(255, 32, 0);
+}
+.search-btn:hover{
+    filter: brightness(0.8);
+}
+.filter{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+#FoodTime, #Cuisins, #Date, #sort, #dining{
+    padding: 12px;
+    text-align: center;
+    width: 207px;
+    border-width: 1px;
+    border-style: solid;
+    color: rgb(73, 64, 55);
+    border-color: #cccccc;
+    border-radius: 5px;
+}
+.btn-row{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+.view-btn{
+    display: inline-flex;
+    padding: 5px;
+    border-radius: 100px;
+    justify-content: center; 
+    border-radius: 50px;
+    background-color: rgb(233, 215, 24);
+}
+#ListView, #MapView{
+    border-radius: 50px;
+    padding: 10px;
+    width: 100px;
+    border: none;
+    font-size: 16px;
+    background-color: rgb(233, 215, 24);
+    cursor: pointer ;
+}
+#ListView, #MapView:hover{
+    background-color: rgb(255, 32, 0);
+    color: white;
+}
+.record-box{
+    text-align: center;
+    font-weight: 500;
+    color: rgb(73, 64, 55);
+    font-size: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 15px;
+    padding: 20px 0;
+    min-height: 350px;
+    border: 1px solid #cccccc;
+    border-radius: 20px;
+    margin-top: 30px;
+    margin-bottom: 50px;
+}
+.ad{
+    display: inline-flex    ;
+    margin-bottom: 100px;
+}
+#ad1{
+    background: url('Images/mid1.jpeg')no-repeat center center/cover;
+    position: absolute;
+    width: 400px;
+    height: 120px;
+    transition: all 0.2s ease-out 0s;
+    border-radius: 5px;
+    border: none;
+    margin-left: 100px;
+}
+#ad1:hover{
+    width: 500px;
+    height: 150px;
+}
+#ad2{
+    background: url('Images/mid2.png')no-repeat center center/cover;
+    position: absolute;
+    margin-left: 600px;
+    width: 400px;
+    height: 120px;
+    transition: all 0.2s ease-out 0s;
+    border-radius: 5px;
+    border: none;
+}
+#ad2:hover{
+    width: 500px;
+    height: 150px;
+}
+
+
+/* Mobile-Section-------------------------------------------------------------------------------------- */
+
+#mobile-app{
+    padding-block: 620px;
+    padding-top: 100px;
+}
+#container3{
+    max-width: 1224px;
+    padding-left: 12px;
+    padding-right: 12px;
+    margin-left: 50px;
+    margin-right: 100px;
+}
+#container3::before{
+    content: "";
+    background-color: rgb(255, 32, 0);
+    position: absolute;
+    height: 460px;
+    width: 55%;
+    left: 0px;
+    z-index: -1;
+    opacity: 0.9;
+    border-radius: 0px 250px 250px 0px;
+}
+#container3::after{
+    content: "";
+    background: url('Images/mobile-img.png') no-repeat center center;
+    position: absolute;
+    height: 612px;
+    width: 70%;
+    left: 0px;
+    z-index: 999;
+    margin-top: -75px;
+}
+#op{
+    position: absolute;
+    border-radius: 100%;
+    height: 30px;
+    width: 30px;
+    color: rgb(253, 254, 255);
+    background-color: rgb(233, 215, 24);
+    border-style: solid;
+    border-color: rgb(253, 254, 255);
+    margin-top: 25px;
+}
+#op:hover{
+    background-color: rgb(51, 51, 51);
+    color: rgb(253, 254, 255);
+    border-color: rgb(253, 254, 255);
+    cursor: pointer;
+}
+.op-1{
+    margin-left: 40px;
+    color: rgb(255, 255, 255);
+}
+.mobile-p{
+    margin-left: 40px;
+    margin-top: -10px;
+    color: rgb(255, 255, 255);
+}
+.mobile{
+    position: absolute;
+    width: 300px;
+    height: 600px;
+}
+.app-ad{
+    position: absolute;
+    margin-top: 75px;
+    margin-left: 900px;
+    width: 480px;
+    height: 320px;
+}
+.line1{
+    color: rgb(217, 198, 0);
+}
+.appDown2 img{
+    width: 150px;
+}
+
+/* Footer Section-------------------------------------------------------------------------------------- */
+
+footer{
+    background-color: black;
+    padding-top: 40px;
+    color: white;
+}
+.container-4{
+    display: flex;
+    position: absolute;
+    justify-content: space-between;
+    max-width: 100%;
+    margin-left: 50px;
+    margin-right: 50px;
+}
+.container-4 h2{
+    text-align: center;
+}
+.t-p{
+    margin-top: 200px;
+    display: inline-flex;
+    background: black;
+    color: white;
+    /* padding: 0px 47px; */
+}
+.social img{
+    filter: invert(100%);
+    margin: 10px;
+    width: 30px;
+    border: solid white;
+}
+.email{
+    margin: 0px 50px 0px 50px;
+}
+.email-1{
+    text-decoration: none;
+    color: white;
+}
+.email-1:hover{
+    text-decoration: underline;
+}
+.address{
+    margin: 0px 50px 0px 50px;
+}
+.social{
+    margin: 0px 50px 0px 50px;
+}
+.social a img:hover{
+    border: 2px solid white;
+}
+.appDownBase{
+    margin: 0px 50px 0px 50px;
+}
+.t-p a{
+    padding-left: 100px;
+    text-decoration: none;
+    color: white;
+}
+.t-p a:hover{
+    text-decoration: underline;
+}
+.end-line{
+    margin-left:550px ;
+}
+.base-app{
+    display: flex;
+}
+.base-img img{
+    width: 130px;
+}
